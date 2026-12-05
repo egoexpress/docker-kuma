@@ -55,7 +55,7 @@ services:
 volumes:
   data:
   db:
-    name: kuma_db_123
+    name: kuma_db
 
 networks:
   frontend:
