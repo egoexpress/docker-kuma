@@ -8,6 +8,17 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["louislam/uptime-kuma"],
       "enabled": false
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["mariadb"],
+      "allowedVersions": "/^12\\.3(\\.[0-9]+)?$/"
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["mariadb"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }

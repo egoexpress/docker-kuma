@@ -28,7 +28,7 @@ services:
         max-file: "3"
 
   db:
-    image: mariadb:10.11
+    image: mariadb:12.3.4
     restart: always
     command:
       - --innodb-buffer-pool-size=64M
@@ -55,7 +55,7 @@ services:
 volumes:
   data:
   db:
-    name: kuma_db
+    name: kuma_db_123
 
 networks:
   frontend:
